@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Facility Reservations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="booking-header">
+        <h2>Facility Reservations</h2>
+        <button class="return-btn" onclick="window.location.href='index.html'">Return to Main</button>
+    </header>
+
+    <section class="booking-form">
+        <p>Pumili ng pwesto at oras para sa iyong pag-aaral</p>
+
+        <form>
+            <label for="location">Location</label>
+            <select id="location" name="location" required>
+                <option value="">Select Location</option>
+                <option value="Main Library">Main Library</option>
+                <option value="Annex">Annex</option>
+            </select>
+
+            <label for="zone">Zone</label>
+            <select id="zone" name="zone" required>
+                <option value="">Select Zone</option>
+                <option value="Quiet Zone">Quiet Zone</option>
+                <option value="Group Study">Group Study</option>
+            </select>
+
+            <label for="category">Category</label>
+            <select id="category" name="category" required>
+                <option value="">Select Category</option>
+                <option value="Study Desk">Study Desk</option>
+                <option value="Computer Station">Computer Station</option>
+                <option value="Conference Room">Conference Room</option>
+            </select>
+
+            <label for="capacity">Capacity</label>
+            <select id="capacity" name="capacity" required>
+                <option value="">Select Capacity</option>
+                <option value="1">1 Person</option>
+                <option value="2-4">2–4 People</option>
+                <option value="5-10">5–10 People</option>
+            </select>
+
+            <button type="submit" class="show-btn">Show Availability</button>
+        </form>
+    </section>
+</body>
+</html>

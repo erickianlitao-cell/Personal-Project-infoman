@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Library Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="admin-container">
+        <!-- Sidebar -->
+        <div class="sidebar">
+            <h2>Admin Panel</h2>
+            <a href="#">Dashboard</a>
+            <a href="index.html">Exit Admin</a>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main">
+            <h1>Welcome back, Admin</h1>
+            <p>Here is the library's activity overview.</p>
+
+            <!-- Tabs -->
+            <div class="tabs">
+                <button>Today</button>
+                <button>This Week</button>
+                <button>This Month</button>
+            </div>
+
+            <!-- Metrics -->
+            <div class="metrics">
+                <div class="metric">
+                    <h2>2</h2>
+                    <p>Total Visits<br><small>(+100% from yesterday)</small></p>
+                </div>
+                <div class="metric">
+                    <h2>2</h2>
+                    <p>Unique Visitors</p>
+                </div>
+                <div class="metric">
+                    <h2>3</h2>
+                    <p>Registered Users</p>
+                </div>
+            </div>
+
+            <!-- Visitors by College -->
+            <div class="card">
+                <h3>Visitors by College</h3>
+                <div class="bar-chart">
+                    <div class="bar">
+                        <span>Outer Studies</span>
+                        <div class="bar-fill" style="width:50%"></div>
+                        <span class="count">1</span>
+                    </div>
+                    <div class="bar">
+                        <span>Nursing</span>
+                        <div class="bar-fill" style="width:50%"></div>
+                        <span class="count">1</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Usage Anomaly Detection -->
+            <div class="card">
+                <h3>Usage Anomaly Detection</h3>
+                <p>Use AI to identify unusual patterns in library visits.</p>
+                <button>Analyze Usage Patterns</button>
+            </div>
+
+            <!-- User Management -->
+            <div class="card">
+                <h3>User Management</h3>
+                <input type="text" placeholder="Search by name or email..." style="width:100%; padding:8px; margin-bottom:10px;">
+                <table>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>College</th>
+                        <th>Blocked</th>
+                    </tr>
+                    <tr>
+                        <td>Admin Staff</td>
+                        <td>admin@neu.edu.ph</td>
+                        <td>N/A</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>Juan Dela Cruz</td>
+                        <td>student1@neu.edu.ph</td>
+                        <td>College of Computer Studies</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>Maria Santos</td>
+                        <td>student2@neu.edu.ph</td>
+                        <td>College of Nursing</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

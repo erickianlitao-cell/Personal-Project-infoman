@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Portal Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="form-container">
+        <h2>Student Information Form</h2>
+        <form>
+            <label for="studentID">Student ID</label>
+            <input type="text" id="studentID" name="studentID" required>
+
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" name="fullname" required>
+
+            <label for="course">Course</label>
+            <select id="course" name="course" required>
+                <option value="">--Select Course--</option>
+                <option value="BSIT">BS Information Technology</option>
+                <option value="BSCS">BS Computer Science</option>
+                <option value="BSECE">BS Electronics Engineering</option>
+            </select>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="contact">Contact Number</label>
+            <input type="text" id="contact" name="contact" required>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+</body>
+</html>

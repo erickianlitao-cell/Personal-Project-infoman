@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Facility Check-in - NEU Library</title>
+</head>
+<body>
+    <header>
+        <a href="index.html">← Back to Home</a>
+        <h1>Facility Check-in</h1>
+        <p>Please fill out the form for facility records.</p>
+    </header>
+
+    <main> 
+        <form action="#" method="post">
+            <!-- AFFILIATION -->
+            <h3>Affiliation</h3>
+            <label><input type="radio" name="affiliation" value="student" required> Student</label><br>
+            <label><input type="radio" name="affiliation" value="faculty"> Faculty Member</label><br>
+            <label><input type="radio" name="affiliation" value="staff"> School Staff</label><br>
+            <label><input type="radio" name="affiliation" value="admin"> Administrator</label><br><br>
+
+            <!-- FULL NAME -->
+            <label for="fullname">Full Name:</label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Last Name, First Name M.I." required><br><br>
+
+            <!-- STUDENT ID -->
+            <label for="studentid">Student ID Number:</label><br>
+            <input type="text" id="studentid" name="studentid" placeholder="000-000-000"><br><br>
+
+            <!-- COLLEGE -->
+            <label for="college">College:</label><br>
+            <select id="college" name="college">
+                <option value="">Select college...</option>
+                <option value="nursing">College of Nursing</option>
+                <option value="cs">College of Computer Studies</option>
+                <option value="education">College of Education</option>
+                <option value="business">College of Business</option>
+            </select><br><br>
+
+            <!-- PURPOSE -->
+            <label for="purpose">Purpose of Visit:</label><br>
+            <select id="purpose" name="purpose">
+                <option value="">Reason for entry...</option>
+                <option value="study">Study</option>
+                <option value="research">Research</option>
+                <option value="borrow">Borrow Books</option>
+                <option value="admin">Admin Work</option>
+            </select><br><br>
+
+            <!-- SUBMIT -->
+            <button type="submit">Confirm Check-in</button>
+        </form>
+    </main>
+</body>
+</html>

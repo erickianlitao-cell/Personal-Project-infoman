@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>NEU Library</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header>
+        <div class="logo">NEU</div>
+        <h2>NEW ERA UNIVERSITY LIBRARY</h2>
+        <nav>
+            <!-- Removed About, Hours, Outreach -->
+            <button class="login-btn" onclick="openPortal()">Login</button>
+            <button class="login-btn" onclick="openRegister()">Register</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Fostering Excellence in a<br>Modern Library</h1>
+        <p>Discover a wide array of resources and services at the New Era University Library.</p>
+
+        <!-- Bagong layout ng buttons -->
+        <div class="hero-actions">
+            <button class="primary-btn" onclick="enterLibrary()">Enter Facility</button>
+            <button class="primary-btn" onclick="goBooking()">Book a Space</button>
+        </div>
+    </section>
+
+    <!-- COMMUNITY / OUTREACH -->
+    <section class="community">
+        <h2>GLOBAL OUTREACH IMPACT</h2>
+        <p>Witnessing the global impact of humanitarian projects of Iglesia Ni Cristo.</p>
+
+        <div class="cards">
+            <div class="card">
+               <img src="https://i.ytimg.com/vi/cb2AFgb7NhQ/hq720.jpg" alt="Lingap India">
+                <h3>Lingap sa Mamamayan in India</h3>
+                <p>Humanitarian projects that bring hope and relief worldwide.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://www.eaglenews.ph/wp-content/uploads/2016/12/EVM_Hansburg-8.jpg" alt="Lingap Africa">
+                <h3>Lingap sa Mamamayan in Africa</h3>
+                <p>Providing free medical and relief goods across the globe.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://2022incmediaorg.storage.googleapis.com/wp-content/uploads/2019/03/02205238/PIO-2018-06-25-01-1024x683.jpg" alt="Eco-Farming">
+                <h3>Eco-Farming in Africa</h3>
+                <p>Supporting sustainable farming practices in local communities.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOURS -->
+    <section class="hours">
+        <h2>Library Operating Hours</h2>
+        <div class="time-boxes">
+            <div class="time-box">
+                <h3>7:00 AM - 5:00 PM</h3>
+                <p>Monday to Friday</p>
+            </div>
+            <div class="time-box">
+                <h3>8:00 AM - 4:00 PM</h3>
+                <p>Saturday</p>
+            </div>
+            <div class="time-box closed">
+                <h3>CLOSED</h3>
+                <p>Sunday</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div>
+            <h3>NEU Library</h3>
+            <p>Committed to academic excellence through modern technology, services, and resources.</p>
+        </div>
+        <div>
+            <h4>Hours</h4>
+            <p>Mon-Fri: 7am-5pm</p>
+            <p>Sat: 8am-4pm</p>
+            <p>Sun: Closed</p>
+        </div>
+        <div>
+            <h4>Contact</h4>
+            <p>Quezon City, Philippines</p>
+            <p>library@neu.edu.ph</p>
+            <p>+63 2 981 4221</p>
+        </div>
+    </footer>
+
+    <!-- LOGIN MODAL -->
+    <div id="portalModal" class="portal-overlay">
+        <div class="portal-container">
+            <span class="close-btn" onclick="closePortal()">&times;</span>
+            <h2>Library Portal Login</h2>
+            <p class="subtitle">Access the study facility systems by choosing your role.</p>
+
+            <div class="portal-item" onclick="selectRole('student')">
+                👤 Continue as Student / Faculty / Staff
+            </div>
+            <div class="portal-item" onclick="selectRole('booking')">
+                📅 Seat & Space Booking
+            </div>
+            <div class="portal-item" onclick="selectRole('admin')">
+                🛡️ Librarian / Administrator
+            </div>
+            <div class="blocked" onclick="blockedAccount()">
+                🚫 Blocked Account (Demo)
+            </div>
+        </div>
+    </div>
+
+    <!-- REGISTER MODAL -->
+    <div id="registerModal" class="portal-overlay">
+        <div class="portal-container">
+            <span class="close-btn" onclick="closeRegister()">&times;</span>
+            <h2>Register</h2>
+            <p class="subtitle">Fill out the form to register as a library user.</p>
+
+            <form onsubmit="alert('Registration submitted!'); closeRegister(); return false;">
+                <label for="regName">Full Name</label>
+                <input type="text" id="regName" name="regName" required>
+
+                <label for="regEmail">Email Address</label>
+                <input type="email" id="regEmail" name="regEmail" required>
+
+                <label for="regCourse">Course</label>
+                <select id="regCourse" name="regCourse" required>
+                    <option value="">--Select Course--</option>
+                    <option value="BSIT">BS Information Technology</option>
+                    <option value="BSCS">BS Computer Science</option>
+                    <option value="BSECE">BS Electronics Engineering</option>
+                </select>
+
+                <label for="regPassword">Password</label>
+                <input type="password" id="regPassword" name="regPassword" required>
+
+                <button type="submit">Submit</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
